@@ -1,6 +1,6 @@
 import ora from 'ora';
-import { uploadFile } from '../utils/aws';
-import { log } from '../utils/logger';
+import { uploadFile } from '../utils/aws.js';
+import { log } from '../utils/logger.js';
 
 export const uploadToS3 = async () => {
   const spinner = ora('Uploading backup to S3...').start();

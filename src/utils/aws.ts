@@ -6,7 +6,7 @@ import {
 import fs from "fs";
 import fetch, { Response } from "node-fetch";
 import { getSignedUrl } from "@aws-sdk/s3-request-presigner";
-import { log } from "./logger";
+import { log } from "./logger.js";
 
 const s3 = new S3Client({ region: process.env.AWS_REGION });
 

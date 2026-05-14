@@ -1,6 +1,6 @@
 import ora from 'ora';
-import { downloadFile } from '../utils/aws';
-import { log } from '../utils/logger';
+import { downloadFile } from '../utils/aws.js';
+import { log } from '../utils/logger.js';
 
 export const downloadFromS3 = async () => {
   const spinner = ora('Downloading backup from S3...').start();
